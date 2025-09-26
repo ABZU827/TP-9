@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alta de Producto</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Alta de Producto - Ferretería</h1>
+  </header>
+  <main class="container">
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Datos del Producto</legend>
+        <div class="form-group">
+          <label for="sku">Código/SKU</label>
+          <input type="text" id="sku" name="sku" pattern="^[A-Za-z0-9-_]{3,20}$" required>
+        </div>
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="100">
+        </div>
+        <div class="form-group">
+          <label for="categoria">Categoría</label>
+          <select id="categoria" name="categoria" required>
+            <option value="">Seleccione...</option>
+            <option value="tornillos">Tornillos</option>
+            <option value="herramientas">Herramientas</option>
+            <option value="pintura">Pintura</option>
+            <option value="electrico">Eléctrico</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="proveedor">Proveedor</label>
+          <select id="proveedor" name="proveedor" required>
+            <option value="">Seleccione...</option>
+            <option>Proveedora Norte</option>
+            <option>Distribuidora FerreMax</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="precio">Precio Unitario</label>
+          <input type="number" id="precio" name="precio" step="0.01" min="0" required>
+        </div>
+        <div class="form-group">
+          <label for="stock_actual">Stock Actual</label>
+          <input type="number" id="stock_actual" name="stock_actual" min="0" required>
+        </div>
+        <div class="form-group">
+          <label for="stock_minimo">Stock Mínimo</label>
+          <input type="number" id="stock_minimo" name="stock_minimo" min="0" required>
+        </div>
+        <div class="form-group">
+          <label for="estado">Estado</label>
+          <select id="estado" name="estado" required>
+            <option value="activo">Activo</option>
+            <option value="inactivo">Inactivo</option>
+          </select>
+        </div>
+        <button type="submit" class="btn">Guardar</button>
+      </fieldset>
+    </form>
+  </main>
+  <footer>
+    <p>Creado por Exequiel Tapia - 6°G - 2025</p>
+  </footer>
+</body>
+</html>

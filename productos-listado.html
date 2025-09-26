@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listado de Productos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Listado de Productos</h1>
+  </header>
+  <main class="container">
+    <section>
+      <form action="#resultados" method="get">
+        <fieldset>
+          <legend>Filtros</legend>
+          <input type="text" name="busqueda" placeholder="Buscar por SKU o nombre">
+          <select name="categoria">
+            <option value="">Todas las categorías</option>
+            <option value="herramientas">Herramientas</option>
+            <option value="pintura">Pintura</option>
+          </select>
+          <select name="estado">
+            <option value="">Todos</option>
+            <option value="activo">Activo</option>
+            <option value="inactivo">Inactivo</option>
+          </select>
+          <button type="submit" class="btn">Filtrar</button>
+        </fieldset>
+      </form>
+    </section>
+    <section id="resultados">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>SKU</th>
+            <th>Nombre</th>
+            <th>Categoría</th>
+            <th>Stock</th>
+            <th>Stock mín.</th>
+            <th>Precio</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>TOR-001</td>
+            <td>Tornillo 10mm</td>
+            <td>Tornillos</td>
+            <td>50</td>
+            <td>10</td>
+            <td>$150</td>
+            <td><span class="badge activo">Activo</span></td>
+            <td><a href="productos-editar.html" class="btn">Editar</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <footer>
+    <p>Creado por Exequiel Tapia - 6°G - 2025</p>
+  </footer>
+</body>
+</html>

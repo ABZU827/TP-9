@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edición de Producto</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Editar Producto</h1>
+  </header>
+  <main class="container">
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Datos del Producto</legend>
+        <div class="form-group">
+          <label for="id_interno">ID Interno</label>
+          <input type="text" id="id_interno" name="id_interno" value="12345" readonly>
+        </div>
+        <div class="form-group">
+          <label for="sku">SKU</label>
+          <input type="text" id="sku" name="sku" value="TOR-001" pattern="^[A-Za-z0-9-_]{3,20}$" required>
+        </div>
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" value="Tornillo 10mm" required>
+        </div>
+        <div class="form-group">
+          <label for="precio">Precio</label>
+          <input type="number" id="precio" name="precio" value="150" step="0.01" required>
+        </div>
+        <div class="form-group">
+          <label for="campo_bloqueado">Campo bloqueado</label>
+          <input type="text" id="campo_bloqueado" value="Solo admin puede cambiar" disabled>
+        </div>
+        <button type="submit" class="btn">Guardar cambios</button>
+        <button type="reset" class="btn btn--secondary">Reset</button>
+      </fieldset>
+    </form>
+  </main>
+  <footer>
+    <p>Creado por Exequiel Tapia - 6°G - 2025</p>
+  </footer>
+</body>
+</html>
